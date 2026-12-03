@@ -1,0 +1,14 @@
+{
+  "slug": "railway",
+  "company": "Railway",
+  "role": "Senior Full-Stack Engineer, Product",
+  "track": "engineer",
+  "why": "Railway takes the infrastructure work out of shipping. I ship across the whole stack, from a FastAPI service to a Next.js app to a React Native build, so I know what that work costs.",
+  "projects": ["taiuo", "soul-yatri", "human-graph"],
+  "tone": "dark",
+  "colors": { "bg": "#13111c", "surface": "#1c1a28", "text": "#ffffff", "muted": "#a9a4bd", "line": "#2e2a40", "primary": "#a78bfe", "onPrimary": "#13111c", "accent": "#f9a8d4" },
+  "fonts": { "display": "IBM Plex Serif", "body": "Inter", "mono": "JetBrains Mono" },
+  "displayWeight": 500,
+  "radius": "10px",
+  "source": "https://railway.com"
+}

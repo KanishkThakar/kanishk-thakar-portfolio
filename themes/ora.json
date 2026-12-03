@@ -1,0 +1,14 @@
+{
+  "slug": "ora",
+  "company": "Ora",
+  "role": "Software Engineer",
+  "track": "engineer",
+  "why": "Ora studies how agents interact with the world. I've built agents that work in real browsers and files, and learned first-hand where products are hard for an agent to use.",
+  "projects": ["human-graph", "voice", "nyayalens"],
+  "tone": "light",
+  "colors": { "bg": "#f7f2e5", "surface": "#fcfbf8", "text": "#1a1a1a", "muted": "#6b665a", "line": "#e3dfcf", "primary": "#161616", "onPrimary": "#f7f2e5", "accent": "#0d9488" },
+  "fonts": { "display": "Sora", "body": "Sora", "mono": "Geist Mono" },
+  "displayWeight": 500,
+  "radius": "6px",
+  "source": "https://ora.ai"
+}

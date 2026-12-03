@@ -1,0 +1,14 @@
+{
+  "slug": "halva",
+  "company": "Halva System",
+  "role": "Long-form YouTube video editor",
+  "track": "video",
+  "why": "Halva makes YouTube videos for B2B and SaaS companies. I edit in Premiere Pro, and because I build software and run a company, I can follow a SaaS script without a briefing.",
+  "projects": ["ecommerce-video", "creators", "soul-yatri"],
+  "tone": "light",
+  "colors": { "bg": "#f0ede4", "surface": "#f6f4ee", "text": "#141415", "muted": "#6f6d68", "line": "#dcd8cc", "primary": "#141415", "onPrimary": "#f0ede4", "accent": "#e0201c" },
+  "fonts": { "display": "Plus Jakarta Sans", "body": "Plus Jakarta Sans", "mono": "JetBrains Mono" },
+  "displayWeight": 700,
+  "radius": "14px",
+  "source": "https://halvasystem.com"
+}

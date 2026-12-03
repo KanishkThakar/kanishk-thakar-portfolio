@@ -1,0 +1,14 @@
+{
+  "slug": "mistral",
+  "company": "Mistral AI",
+  "role": "Applied AI Engineer",
+  "track": "engineer",
+  "why": "Mistral builds open models that customers run on their own hardware. I run open models on mine: a speech-to-speech system on Apple Silicon in English, Hindi and Gujarati.",
+  "projects": ["voice", "human-graph", "nyayalens"],
+  "tone": "light",
+  "colors": { "bg": "#fbfbf8", "surface": "#f5f4ef", "text": "#18181b", "muted": "#5f5f6b", "line": "#e4e3de", "primary": "#e03d00", "onPrimary": "#ffffff", "accent": "#ffaf01" },
+  "fonts": { "display": "Inter", "body": "Inter", "mono": "DM Mono" },
+  "displayWeight": 600,
+  "radius": "0px",
+  "source": "https://mistral.ai"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "taskade",
+  "company": "Taskade",
+  "role": "AI Forward Deployed Engineer",
+  "track": "engineer",
+  "why": "Taskade turns a business process into a live app run by agents. I build agents that carry out real browser and file workflows, and wait for a person's approval before they act.",
+  "projects": ["human-graph", "taiuo", "voice"],
+  "tone": "light",
+  "colors": { "bg": "#f6f2ea", "surface": "#fffdf8", "text": "#0a0a0c", "muted": "#5d5a55", "line": "#e2dccf", "primary": "#d4134a", "onPrimary": "#ffffff", "accent": "#12bcfe" },
+  "fonts": { "display": "Geist", "body": "Geist", "mono": "Geist Mono" },
+  "displayWeight": 700,
+  "radius": "16px",
+  "source": "https://www.taskade.com"
+}

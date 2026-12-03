@@ -1,0 +1,91 @@
+{
+  "name": "Kanishk Thakar",
+  "location": "Mumbai, India · works remotely",
+  "email": "kanishkthakar@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/kanishkthakar",
+  "github": "https://github.com/KanishkThakar",
+  "resume": "/assets/resume/Kanishk_Thakar_Resume.pdf",
+  "samples": "https://drive.google.com/drive/folders/1lo7dTTynhRndVo3QOrt_TjWOVZ3LslhD",
+  "headline": "I build voice AI and full-stack products, and I edit video people actually watch.",
+  "sub": "Co-founder of Soul Yatri. I ship on-device speech systems, agents that ask before they act, and web and mobile apps for US clients. I also cut reels, YouTube videos and ads in Premiere Pro.",
+  "tracks": {
+    "engineer": {
+      "label": "AI / full-stack engineer",
+      "body": "Speech-to-speech on Apple Silicon, voice agents with approvals, OCR pipelines, and product work across FastAPI, Next.js and React Native.",
+      "tags": ["Python", "TypeScript", "FastAPI", "Next.js", "React Native", "MLX"]
+    },
+    "video": {
+      "label": "Video editor",
+      "body": "Two years of ecommerce video editing in Premiere Pro: reels, YouTube and ads. One creator account I edit for reached 27.5M views in 30 days.",
+      "tags": ["Premiere Pro", "Reels", "YouTube", "Ads"]
+    },
+    "growth": {
+      "label": "Growth / content",
+      "body": "I run a company and edit for creators, so I know what a piece of content has to do: hold attention, explain the product, and bring people back.",
+      "tags": ["Short-form", "Creator content", "Founder-led", "Soul Yatri"]
+    }
+  },
+  "projects": {
+    "voice": {
+      "title": "On-device multilingual speech-to-speech",
+      "kind": "Voice AI",
+      "body": "A speech-to-speech assistant that runs on Apple Silicon: ASR into an LLM into TTS, in English, Hindi and Gujarati. Audio streams both ways and you can interrupt it mid-sentence.",
+      "stack": ["MLX", "Python", "ASR", "LLM", "TTS", "WebSockets"],
+      "tracks": ["engineer"]
+    },
+    "human-graph": {
+      "title": "Human Graph",
+      "kind": "Voice agents",
+      "body": "Voice agents that carry out browser and file workflows from a spoken request. Every action that matters waits for an approval, can be cancelled, and leaves a receipt.",
+      "stack": ["Python", "TypeScript", "Playwright", "Ollama"],
+      "tracks": ["engineer"]
+    },
+    "nyayalens": {
+      "title": "NyayaLens",
+      "kind": "Computer vision",
+      "body": "OCR and visual-evidence pipelines for package labels. Each reading keeps its confidence and the image region it came from, so a person can check it.",
+      "stack": ["PaddleOCR", "OpenCV", "FastAPI"],
+      "tracks": ["engineer"]
+    },
+    "taiuo": {
+      "title": "Taiuo Tech",
+      "kind": "Client delivery",
+      "body": "Full-stack delivery for US clients, plus a skin-analysis product that runs across a FastAPI backend, a Next.js web app and a React Native mobile app.",
+      "stack": ["FastAPI", "Next.js", "React Native", "Expo"],
+      "tracks": ["engineer"]
+    },
+    "soul-yatri": {
+      "title": "Soul Yatri",
+      "kind": "Company I co-founded",
+      "body": "A wellbeing platform with agentic Jyotish software and voice AI. I work across the product, the business and the content.",
+      "stack": ["Voice AI", "Agents", "Web and mobile"],
+      "link": "https://soulyatri.com",
+      "linkLabel": "soulyatri.com",
+      "tracks": ["engineer", "growth"]
+    },
+    "creators": {
+      "title": "Short-form editing for creators",
+      "kind": "Video",
+      "body": "I edit for three Instagram creators. One of the accounts, @lucknowiinjapan, reached 27.5M views in 30 days.",
+      "stack": ["Premiere Pro", "Reels", "Captions", "Pacing"],
+      "link": "#creators",
+      "linkLabel": "See the accounts",
+      "tracks": ["video", "growth"]
+    },
+    "ecommerce-video": {
+      "title": "Ecommerce video editing",
+      "kind": "Video",
+      "body": "Two years of editing for ecommerce brands in Premiere Pro: reels, YouTube videos and ads.",
+      "stack": ["Premiere Pro", "YouTube", "Ads", "Reels"],
+      "link": "https://drive.google.com/drive/folders/1lo7dTTynhRndVo3QOrt_TjWOVZ3LslhD",
+      "linkLabel": "Work samples",
+      "tracks": ["video", "growth"]
+    }
+  },
+  "defaultProjects": ["voice", "human-graph", "creators"],
+  "creators": [
+    { "handle": "lucknowiinjapan", "url": "https://instagram.com/lucknowiinjapan", "stat": "27.5M", "statLabel": "views in 30 days" },
+    { "handle": "singhtanisha15", "url": "https://instagram.com/singhtanisha15" },
+    { "handle": "astrobyashi", "url": "https://instagram.com/astrobyashi" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "factory",
+  "company": "Factory",
+  "role": "Technical Support Engineer, APAC",
+  "track": "engineer",
+  "why": "Factory puts coding agents into real engineering teams. I build agents with approvals and receipts, and I've delivered software to clients, so I can debug the agent and explain it to the person using it.",
+  "projects": ["human-graph", "taiuo", "nyayalens"],
+  "tone": "dark",
+  "colors": { "bg": "#020202", "surface": "#161413", "text": "#f2f0f0", "muted": "#a49d9a", "line": "#2e2c2b", "primary": "#ef6f2e", "onPrimary": "#020202", "accent": "#f0a330" },
+  "fonts": { "display": "Geist", "body": "Geist", "mono": "Geist Mono" },
+  "displayWeight": 500,
+  "radius": "2px",
+  "source": "https://factory.ai"
+}
