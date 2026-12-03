@@ -1,0 +1,31 @@
+{
+  "slug": "bouvale",
+  "company": "Bouvale Group",
+  "role": "Video Ad Editor (Meta Direct Response), freelance",
+  "track": "video",
+  "why": "Bouvale needs a video ad editor, and I have two years of editing reels, YouTube videos and ads for ecommerce brands in Premiere Pro.",
+  "projects": [
+    "ecommerce-video",
+    "creators",
+    "soul-yatri"
+  ],
+  "tone": "light",
+  "colors": {
+    "bg": "#f5f5f3",
+    "surface": "#fafaf9",
+    "text": "#17181a",
+    "muted": "#6b6d70",
+    "line": "#dedfdc",
+    "primary": "#17181a",
+    "onPrimary": "#f5f5f3",
+    "accent": "#2f5bd8"
+  },
+  "fonts": {
+    "display": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "displayWeight": 700,
+  "radius": "12px",
+  "source": "unverified: company site not found, neutral palette"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "phantom",
+  "company": "Phantom",
+  "role": "Software Engineer, Backend (Trading)",
+  "track": "engineer",
+  "why": "Phantom's backend work is about getting actions right when they matter, and I have built FastAPI services plus agents where every consequential action waits for an approval and leaves a receipt.",
+  "projects": ["taiuo", "human-graph", "voice"],
+  "tone": "dark",
+  "colors": { "bg": "#1c1c1c", "surface": "#262626", "text": "#ffffff", "muted": "#b4b4b4", "line": "#3a3a3a", "primary": "#ab9ff2", "onPrimary": "#1c1c1c", "accent": "#ffd600" },
+  "fonts": { "display": "Manrope", "body": "Inter", "mono": "JetBrains Mono" },
+  "displayWeight": 700,
+  "radius": "14px",
+  "source": "https://phantom.com"
+}

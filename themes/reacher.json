@@ -1,0 +1,31 @@
+{
+  "slug": "reacher",
+  "company": "Reacher",
+  "role": "Backend Software Engineer",
+  "track": "engineer",
+  "why": "Reacher is hiring a backend engineer, and I ship FastAPI backends for US clients alongside Next.js and React Native apps.",
+  "projects": [
+    "taiuo",
+    "human-graph",
+    "nyayalens"
+  ],
+  "tone": "light",
+  "colors": {
+    "bg": "#f3f6ff",
+    "surface": "#ffffff",
+    "text": "#101828",
+    "muted": "#3d4c66",
+    "line": "#d5e4f5",
+    "primary": "#2f5fd0",
+    "onPrimary": "#ffffff",
+    "accent": "#5638d6"
+  },
+  "fonts": {
+    "display": "Hanken Grotesk",
+    "body": "Hanken Grotesk",
+    "mono": "IBM Plex Mono"
+  },
+  "displayWeight": 700,
+  "radius": "12px",
+  "source": "https://www.reacherapp.com"
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "rival",
+  "company": "Rival Insurance Technology",
+  "role": "AI Builder (Software Development)",
+  "track": "engineer",
+  "why": "Rival builds software, and I build AI products end to end, from on-device speech systems to voice agents that wait for approval to a FastAPI, Next.js and React Native stack.",
+  "projects": ["taiuo", "human-graph", "nyayalens"],
+  "tone": "light",
+  "colors": { "bg": "#ffffff", "surface": "#f3f7fc", "text": "#16140c", "muted": "#5b6577", "line": "#dbe5f1", "primary": "#0056b1", "onPrimary": "#ffffff", "accent": "#59bf98" },
+  "fonts": { "display": "DM Sans", "body": "DM Sans", "mono": "JetBrains Mono" },
+  "displayWeight": 600,
+  "radius": "10px",
+  "source": "https://www.rivalit.com"
+}

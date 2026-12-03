@@ -1,0 +1,14 @@
+{
+  "slug": "answerthis",
+  "company": "AnswerThis",
+  "role": "Product Engineer",
+  "track": "engineer",
+  "why": "AnswerThis is a research assistant, and I build products where every reading keeps its confidence and the source region it came from, so a person can check it.",
+  "projects": ["nyayalens", "taiuo", "human-graph"],
+  "tone": "light",
+  "colors": { "bg": "#fbfaf7", "surface": "#ffffff", "text": "#091e42", "muted": "#637381", "line": "#e7e2d7", "primary": "#a53e5a", "onPrimary": "#ffffff", "accent": "#e3c3cc" },
+  "fonts": { "display": "Crimson Text", "body": "Manrope", "mono": "DM Mono" },
+  "displayWeight": 600,
+  "radius": "12px",
+  "source": "https://answerthis.io"
+}

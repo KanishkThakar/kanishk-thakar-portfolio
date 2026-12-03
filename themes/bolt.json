@@ -1,0 +1,14 @@
+{
+  "slug": "bolt",
+  "company": "Bolt.new",
+  "role": "Senior Applied AI Engineer",
+  "track": "engineer",
+  "why": "Bolt.new turns a prompt into a working app, and I build agents that act on a spoken request while asking before anything important happens, alongside full-stack products across FastAPI, Next.js and React Native.",
+  "projects": ["human-graph", "voice", "taiuo"],
+  "tone": "dark",
+  "colors": { "bg": "#111114", "surface": "#1e1e21", "text": "#ffffff", "muted": "#a1a1aa", "line": "#2e2e33", "primary": "#1488fc", "onPrimary": "#ffffff", "accent": "#8b5cf6" },
+  "fonts": { "display": "Schibsted Grotesk", "body": "Inter", "mono": "JetBrains Mono" },
+  "displayWeight": 600,
+  "radius": "10px",
+  "source": "https://bolt.new"
+}

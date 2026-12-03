@@ -1,0 +1,31 @@
+{
+  "slug": "dash-studios",
+  "company": "Dash Studios Interactive",
+  "role": "Social Media & Content Marketing Manager (remote)",
+  "track": "growth",
+  "why": "Dash Studios is hiring for social and content, and I already edit short-form content for three Instagram creators, one of whom reached 27.5M views in 30 days.",
+  "projects": [
+    "creators",
+    "soul-yatri",
+    "ecommerce-video"
+  ],
+  "tone": "dark",
+  "colors": {
+    "bg": "#120b1f",
+    "surface": "#1b1230",
+    "text": "#f4eefc",
+    "muted": "#a89cc0",
+    "line": "#2e2248",
+    "primary": "#7c3aed",
+    "onPrimary": "#ffffff",
+    "accent": "#f5b942"
+  },
+  "fonts": {
+    "display": "Lilita One",
+    "body": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "displayWeight": 400,
+  "radius": "16px",
+  "source": "https://dashstudios.tech"
+}

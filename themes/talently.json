@@ -1,0 +1,31 @@
+{
+  "slug": "talently",
+  "company": "Talently",
+  "role": "Content Creator (Long-Form Educational Video)",
+  "track": "video",
+  "why": "Talently wants educational long-form video, and I have two years of YouTube and ecommerce editing in Premiere Pro plus creator accounts where one reached 27.5M views in 30 days.",
+  "projects": [
+    "ecommerce-video",
+    "creators",
+    "soul-yatri"
+  ],
+  "tone": "light",
+  "colors": {
+    "bg": "#f5f5f3",
+    "surface": "#ffffff",
+    "text": "#16181d",
+    "muted": "#5f6470",
+    "line": "#deded9",
+    "primary": "#1f3a5f",
+    "onPrimary": "#ffffff",
+    "accent": "#3b82f6"
+  },
+  "fonts": {
+    "display": "Inter",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "displayWeight": 600,
+  "radius": "12px",
+  "source": "unverified: company site not confirmed, neutral palette"
+}
