@@ -1,0 +1,31 @@
+{
+  "slug": "shadow-light",
+  "company": "Shadow Light Studios",
+  "role": "Short Form Video Editor",
+  "track": "video",
+  "why": "For Lucknowi in Japan I edit creator reels; for Soul Yatri I edited a short film. These samples show how I handle pacing across short and long cuts.",
+  "projects": [
+    "creators",
+    "ecommerce-video",
+    "soul-yatri"
+  ],
+  "tone": "dark",
+  "colors": {
+    "bg": "#12111b",
+    "surface": "#181625",
+    "text": "#ffffff",
+    "muted": "#c8c8c8",
+    "line": "#544f65",
+    "primary": "#e5f068",
+    "onPrimary": "#12111b",
+    "accent": "#fea900"
+  },
+  "fonts": {
+    "display": "Barlow Condensed",
+    "body": "DM Sans",
+    "mono": "IBM Plex Mono"
+  },
+  "displayWeight": 400,
+  "radius": "16px",
+  "source": "https://www.slsvideo.com/"
+}
