@@ -33,5 +33,5 @@
     "gap": "Your launch makes the right argument against realtime setups that answer every noise, but doesn't publish latency or say whether speech runs on the robot. Conference floors have bad Wi-Fi, so a cloud-only loop fails exactly when the robot is on show.",
     "plan": "MLX Whisper, a small local LLM and local TTS on a Mac or Jetson-class box. VAD plus an 'is this directed at me' check, barge-in handling, and a published per-stage latency breakdown (ASR, LLM, TTS in ms) recorded in a noisy room."
   },
-  "resume": "/for/lightberry/Kanishk_Thakar_Lightberry.pdf"
+  "resume": "/resumes/Kanishk_Thakar_Lightberry.pdf"
 }
