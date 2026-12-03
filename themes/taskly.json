@@ -1,0 +1,31 @@
+{
+  "slug": "taskly",
+  "company": "Taskly",
+  "role": "Frontend Developer",
+  "track": "engineer",
+  "why": "Taskly\u2019s customers post and manage tasks on a phone. At Taiuo I built guided photo capture, and at NyayaLens I worked on the evidence view that follows a scan. Both projects required making the next step clear on a small screen.",
+  "projects": [
+    "taiuo",
+    "nyayalens",
+    "soul-yatri"
+  ],
+  "tone": "light",
+  "colors": {
+    "bg": "#FAFAFA",
+    "surface": "#FFFFFF",
+    "text": "#141414",
+    "muted": "#545454",
+    "line": "#E5E5E5",
+    "primary": "#141414",
+    "onPrimary": "#FAFAFA",
+    "accent": "#245EBE"
+  },
+  "fonts": {
+    "display": "Geist",
+    "body": "Geist",
+    "mono": "Geist Mono"
+  },
+  "displayWeight": 500,
+  "radius": "2px",
+  "source": "https://tasklyanything.ai/careers/frontend-developer"
+}
