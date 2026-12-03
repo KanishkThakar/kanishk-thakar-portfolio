@@ -51,6 +51,7 @@ function projectCard(id, featured, n) {
 }
 
 function page(t) {
+  const resume = t && t.resume ? t.resume : c.resume;
   const th = { ...DEFAULT, ...(t || {}) };
   const col = th.colors;
   const top = t ? t.projects : c.defaultProjects;
@@ -85,7 +86,7 @@ ${t ? '<meta name="robots" content="noindex">' : ''}
     <a href="#work">Work</a>
     <a href="#creators">Video</a>
     <a href="#contact">Contact</a>
-    <a class="btn btn--small" href="${c.resume}" download>Resume</a>
+    <a class="btn btn--small" href="${resume}" download>Resume</a>
   </nav>
 </header>
 <main id="main">
@@ -97,10 +98,21 @@ ${t ? '<meta name="robots" content="noindex">' : ''}
   <p class="sub">${esc(c.sub)}</p>`}
   <div class="cta">
     <a class="btn" href="mailto:${c.email}">Email me</a>
-    <a class="btn btn--ghost" href="${c.resume}" download>Download resume</a>
+    <a class="btn btn--ghost" href="${resume}" download>Download resume</a>
     <a class="link" href="#work">See the work <span aria-hidden="true">↓</span></a>
   </div>
 </section>
+
+${t && t.pitch ? `<section class="work pitch" aria-label="What I would build for ${esc(t.company)}">
+  <div class="head">
+    <p class="label">For ${esc(t.company)}</p>
+    <h2>${esc(t.pitch.title)}</h2>
+  </div>
+  <div class="grid">
+    <article class="card card--top"><p class="label"><span class="num">01</span>What I noticed</p><p>${esc(t.pitch.gap)}</p></article>
+    <article class="card card--top"><p class="label"><span class="num">02</span>What I'd build</p><p>${esc(t.pitch.plan)}</p>${t.pitch.link ? `<a class="more" href="${esc(t.pitch.link)}" target="_blank" rel="noopener">See it <span aria-hidden="true">→</span></a>` : ''}</article>
+  </div>
+</section>` : ''}
 
 <section class="tracks" aria-label="What I do">
   ${trackOrder.map((k, i) => {
@@ -146,7 +158,7 @@ ${t ? '<meta name="robots" content="noindex">' : ''}
   <h2>${t ? `Happy to walk the ${esc(t.company)} team through any of this.` : 'Have a role or a project in mind?'}</h2>
   <a class="mail" href="mailto:${c.email}">${c.email}</a>
   <div class="cta">
-    <a class="btn" href="${c.resume}" download>Download resume</a>
+    <a class="btn" href="${resume}" download>Download resume</a>
     <a class="btn btn--ghost" href="${c.linkedin}" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn btn--ghost" href="${c.github}" target="_blank" rel="noopener">GitHub</a>
   </div>

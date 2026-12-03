@@ -1,0 +1,37 @@
+{
+  "slug": "lightberry",
+  "company": "Lightberry",
+  "role": "Software Engineer, Voice AI",
+  "track": "engineer",
+  "why": "Lightberry wants robots that only speak when spoken to. I build on-device speech loops with streaming and interruption handling, so the robot keeps listening properly even when the demo-floor Wi-Fi dies.",
+  "projects": [
+    "voice",
+    "human-graph",
+    "taiuo"
+  ],
+  "tone": "light",
+  "colors": {
+    "bg": "#fffdf6",
+    "surface": "#ffffff",
+    "text": "#141310",
+    "muted": "#5f5b4e",
+    "line": "#e9e4d3",
+    "primary": "#141310",
+    "onPrimary": "#fffdf6",
+    "accent": "#ffd31a"
+  },
+  "fonts": {
+    "display": "Source Serif 4",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "displayWeight": 500,
+  "radius": "6px",
+  "source": "https://lightberry.com",
+  "pitch": {
+    "title": "An offline speech loop that knows when it's being addressed",
+    "gap": "Your launch makes the right argument against realtime setups that answer every noise, but doesn't publish latency or say whether speech runs on the robot. Conference floors have bad Wi-Fi, so a cloud-only loop fails exactly when the robot is on show.",
+    "plan": "MLX Whisper, a small local LLM and local TTS on a Mac or Jetson-class box. VAD plus an 'is this directed at me' check, barge-in handling, and a published per-stage latency breakdown (ASR, LLM, TTS in ms) recorded in a noisy room."
+  },
+  "resume": "/for/lightberry/Kanishk_Thakar_Lightberry.pdf"
+}
