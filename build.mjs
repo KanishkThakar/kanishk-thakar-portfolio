@@ -93,10 +93,11 @@ ${t ? '<meta name="robots" content="noindex">' : ''}
 <section class="hero${t ? " hero--for" : ""}">
   ${t ? `<p class="for"><span class="dot" aria-hidden="true"></span>For the ${esc(t.role)} role at ${esc(t.company)}</p>
   <h1>${esc(t.why)}</h1>
-  <p class="sub">${esc(c.sub)}</p>` : `<p class="for"><span class="dot" aria-hidden="true"></span>${esc(c.location)}</p>
+  <p class="sub">${t.track==="video" ? "I edit creator reels, YouTube videos and ads in Premiere Pro and DaVinci Resolve. Explore the agency work at Yatri Media and my selected edits below." : esc(c.sub)}</p>` : `<p class="for"><span class="dot" aria-hidden="true"></span>${esc(c.location)}</p>
   <h1>${esc(c.headline)}</h1>
   <p class="sub">${esc(c.sub)}</p>`}
   <div class="cta">
+    ${t?.track==="video" ? `<a class="btn" href="https://www.yatrimedia.com/">Yatri Media · Video portfolio ↗</a>` : ""}
     <a class="btn" href="mailto:${c.email}">Email me</a>
     <a class="btn btn--ghost" href="${resume}" download>Download resume</a>
     <a class="link" href="#work">See the work <span aria-hidden="true">↓</span></a>
@@ -114,7 +115,7 @@ ${t && t.pitch ? `<section class="work pitch" aria-label="What I would build for
   </div>
 </section>` : ''}
 
-<section class="tracks" aria-label="What I do">
+${t?.track==='video' ? '' : `<section class="tracks" aria-label="What I do">
   ${trackOrder.map((k, i) => {
     const tr = c.tracks[k];
     return `<div class="track${t && i === 0 ? ' track--lead' : ''}">
@@ -124,7 +125,7 @@ ${t && t.pitch ? `<section class="work pitch" aria-label="What I would build for
     <ul class="tags">${tr.tags.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
   </div>`;
   }).join('\n  ')}
-</section>
+</section>`}
 
 <section id="work" class="work">
   <div class="head">
@@ -134,10 +135,10 @@ ${t && t.pitch ? `<section class="work pitch" aria-label="What I would build for
   <div class="grid grid--top">
     ${top.map((id, i) => projectCard(id, true, i + 1)).join('\n    ')}
   </div>
-  <h3 class="minor">More work</h3>
+  ${t?.track==='video' ? '' : `<h3 class="minor">More work</h3>
   <div class="grid">
     ${rest.map((id) => projectCard(id, false)).join('\n    ')}
-  </div>
+  </div>`}
 </section>
 
 <section id="creators" class="creators">
